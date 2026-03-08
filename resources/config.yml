@@ -1,0 +1,13 @@
+---
+send-discord: true
+local: false
+restart-time: 240
+database:
+  host:
+  user:
+  pass:
+  dbname: moderation
+  db2name: logger
+  db3name: cosmetic
+  port: 3306
+...
